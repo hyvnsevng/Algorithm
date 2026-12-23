@@ -1,9 +1,13 @@
 #include <iostream>
+
 using namespace std;
 
 int main() {
-  int A, B;
-  cin >> A >> B;
-  cout << A + B << endl;
-  return 0;
+    ios::sync_with_stdio(false);
+    cin.tie(NULL);
+    cout.tie(NULL);
+    
+    int a, b;
+    cin >> a >> b;
+    cout << a + b;
 }
